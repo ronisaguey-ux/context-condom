@@ -41,13 +41,3 @@ python3 run_pipeline.py
 # Run unit tests
 python3 tests/test_pipeline.py -v
 ```
-
-## Our stack
-
-Built inside our own agent stack and recommended alongside it:
-
-- [token-condom](https://github.com/ronisaguey-ux/token-condom) — trims tool output (JSON, logs, tables) before it reaches the model.
-- [commit-condom](https://github.com/ronisaguey-ux/commit-condom) — the pre-push gate these commits go through: file and line caps, conventional subjects, secret scan.
-
-This project still runs standalone, but outside that stack you re-wire delivery, model fallback
-and the commit gate yourself.
