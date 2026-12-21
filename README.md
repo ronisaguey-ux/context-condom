@@ -1,4 +1,4 @@
-# Context Rot Detector V2 (Signals 1–15, `tokens_since_compaction` Buckets, 900k Window)
+# Context Condom V2 (Signals 1–15, `tokens_since_compaction` Buckets, 900k Window)
 
 An architecture-calibrated behavioral telemetry and compaction-threshold optimizer for **OpenCode** (`opencode.db`), tailored for **900k-context-window, `AGENTS.md`-injected, memory-gated** setups.
 
